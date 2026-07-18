@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="Vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mảng</title>
+  </head>
+  <body>
+    <script>
+      let diemLop = [7, 9, 4, 8, 6, 10, 3, 5];
+      let soLuong = diemLop.length;
+      let tong = 0;
+      let diemCaoNhat = diemLop[0];
+      let diemThapNhat = diemLop[0];
+      let soHocVienDat = 0;
+      for (let a = 0; a < diemLop.length; a++) {
+        tong += diemLop[a];
+        if (diemLop[a] > diemCaoNhat) {
+          diemCaoNhat = diemLop[a];
+        }
+        if (diemLop[a] < diemThapNhat) {
+          diemThapNhat = diemLop[a];
+        }
+        if (diemLop[a] >= 5) {
+          soHocVienDat++;
+        }
+      }
+      let diemTrungBinh = tong / soLuong;
+      console.log("Số Lượng Học Viên:", soLuong);
+      console.log("Tổng Điểm:", tong);
+      console.log("Điểm Trung Bình:", diemTrungBinh);
+      console.log("Điểm Cao Nhất:", diemCaoNhat);
+      console.log("Điểm Thấp Nhất:", diemThapNhat);
+      console.log("Số Lượng Học Viên Đạt:", soHocVienDat);
+    </script>
+  </body>
+</html>
